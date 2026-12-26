@@ -1,108 +1,120 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=200&section=header&text=Behnaz%20Eslami&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Clinical%20AI%20Researcher%20%C2%B7%20Ph.D.%20Candidate%20%C2%B7%20Loyola%20University%20Chicago&descAlignY=60&descSize=15&descColor=a7f3d0" width="100%"/>
+<img alt="Behnaz Eslami &#183; Clinical AI Researcher &#183; Ph.D. Candidate &#183; Loyola University Chicago" src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=200&section=header&text=Behnaz%20Eslami&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Clinical%20AI%20Researcher%20%C2%B7%20Ph.D.%20Candidate%20%C2%B7%20Loyola%20University%20Chicago&descAlignY=60&descSize=15&descColor=a7f3d0" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Google Scholar](https://img.shields.io/badge/Scholar-88%20Citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ZCOlXioAAAAJ&hl=en)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-14%20Papers-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Behnaz-Eslami)
+[![Google Scholar](https://img.shields.io/badge/Scholar-103%20Citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ZCOlXioAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Behnaz-Eslami)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/behnaz-eslami-3b800055)
 [![Email](https://img.shields.io/badge/Email-beslami@luc.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beslami@luc.edu)
 
 </div>
 
 <br>
-<!-- <img align="right" width="240" src="https://github-readme-stats.vercel.app/api/top-langs/?username=behnazeslami&layout=compact&theme=default&hide_border=true&title_color=0f766e&text_color=3d4451&bg_color=fafaf8"/> -->
+<!-- <img alt="Clinical AI animation" align="right" width="240" src="https://github-readme-stats.vercel.app/api/top-langs/?username=behnazeslami&layout=compact&theme=default&hide_border=true&title_color=0f766e&text_color=3d4451&bg_color=fafaf8"/> -->
 
-### 🩺 About Me
+### &#129658; About Me
 
 
-<img align="right" width="35%" src="https://miro.medium.com/v2/resize:fit:875/0*yBvA5CnEX3Sd4aod.gif"/>
+<img alt="Clinical AI animation" align="right" width="35%" src="https://miro.medium.com/v2/resize:fit:875/0*yBvA5CnEX3Sd4aod.gif"/>
 
-I am a **Ph.D. Candidate** in Computer Science & Health Informatics at **Loyola University Chicago**, building AI systems at the intersection of **Large Language Models** and **clinical medicine**.
 
-My research focuses on extracting structured knowledge from unstructured clinical text — ICU physician notes, EHRs, and clinical narratives — to build AI tools that genuinely support patient care at the bedside and beyond.
+I&#8217;m **Behnaz Eslami**, a Ph.D. candidate in Computer Science at **Loyola University Chicago**. I study how large language models learn from clinical notes.
 
-- 🔬 **88 citations · 14 publications · 2,100+ reads**
-- 🏥 Graduate Research Assistant · Loyola University Chicago
-- 📍 Chicago, IL
-- 💬 Ask me about **Clinical NLP, LLMs, EHR AI, Digital Twins, SparkNLP Healthcare**
+My current research asks whether a model can get better at predicting medications from ICU notes while still following general instructions. I test both abilities before and after fine-tuning.
 
-<br clear="right"/>
+- &#127973; **Graduate Research Assistant** &#183; Loyola University Chicago
+- &#129516; **Former Data Scientist Intern** &#183; Regeneron Pharmaceuticals
+- &#128205; Chicago, IL
+- &#128172; Ask me about clinical NLP, continual learning, and digital twins.
 
 <br clear="right"/>
 
 ---
 
-## 🧠 Research Focus
+## &#129504; Research Focus
 
 <table>
 <tr>
-<td width="50%">
-
-**🤖 Clinical NLP & LLMs**
-Assertion detection, named entity recognition, and clinical concept extraction from unstructured physician notes using large language models and healthcare-specific NLP pipelines (SparkNLP Healthcare, BioBERT).
-
+<td width="50%" valign="top">
+<strong>&#129302; Continual Learning for Clinical LLMs</strong>
+<p>I compare models trained on a mix of clinical notes and instructions with models trained on each dataset in sequence. I measure what they learn and which skills they retain.</p>
 </td>
-<td width="50%">
-
-**🏥 Digital Twins for ICU**
-Fine-tuning LLaMA-3 with LoRA on ICU physician notes (MIMIC-III) for personalized medication management and clinical decision support in the Medical ICU.
-
+<td width="50%" valign="top">
+<strong>&#127973; Digital Twins in the ICU</strong>
+<p>I fine-tuned Llama 3 with LoRA on MIMIC-III notes to predict a masked medication from its context. I also tested whether training on medical ICU notes improved predictions for that specialty.</p>
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**📋 Health Informatics & EHR AI**
-Structured information extraction from Electronic Health Records using scalable NLP pipelines. Patient phenotyping, clinical entity linking, and de-identification with SparkNLP Healthcare NER models.
-
+<td width="50%" valign="top">
+<strong>&#128203; Clinical Concept Extraction</strong>
+<p>I combine Spark NLP, sentence embeddings, and LLMs to identify clinical concepts in discharge summaries and link them to standard medical terms.</p>
 </td>
-<td width="50%">
-
-**⚗️ Generative AI in Medicine**
-Domain-specific embeddings (BioBERT, clinical sentence transformers), performance-driven voting frameworks, and context-specific fine-tuning for clinical AI tasks on i2b2 and MIMIC datasets.
-
+<td width="50%" valign="top">
+<strong>&#128269; Clinical Language in Context</strong>
+<p>&#8220;Pneumonia,&#8221; &#8220;possible pneumonia,&#8221; and &#8220;no evidence of pneumonia&#8221; describe different findings. I study how combining predictions from several models helps distinguish them.</p>
 </td>
 </tr>
 </table>
 
 ---
 
-## 📄 Selected Publications
+## &#129516; Industry Experience
 
-> **2026** &nbsp;|&nbsp; 📕 **A Hybrid Language Framework for Ontology-Based Clinical Concept Extraction**
-> *Journal of Healthcare Informatics Research* &nbsp;·&nbsp; Springer &nbsp;·&nbsp; [doi:10.1007/s41666-026-00232-0](https://link.springer.com/article/10.1007/s41666-026-00232-0) &nbsp;·&nbsp;
-> ***Behnaz Eslami** · Dmitriy Dligach · Nazanin Azarvash · Paula de la Pena · Benjamin Strickland · Samie Tootooni* &nbsp;--&nbsp;
-> SparkNLP NER · SentenceBERT · LLaMA3-8B · Mistral-7B · UMLS · SNOMED CT · MIMIC-III Discharge Summaries
+**Regeneron Pharmaceuticals** &nbsp; &#183; &nbsp; Data Scientist Intern &nbsp; &#183; &nbsp; June&#8211;August 2026  
+*Molecular Profiling and Data Science*
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>&#129514; Genomics Data Curation</strong>
+<p>I built workflows with Claude to extract tissue, disease, and treatment information from single-cell and bulk RNA-seq studies so researchers could find comparable samples across studies.</p>
+</td>
+<td width="50%" valign="top">
+<strong>&#129517; Ontology Mapping &amp; Validation</strong>
+<p>I used BioLORD embeddings and vector search to map sample descriptions to standard terms, checked the results against curated examples, and built Shiny dashboards for reviewers.</p>
+</td>
+</tr>
+</table>
 
-> **2025** &nbsp;|&nbsp; 📘 **Toward Digital Twins in the Intensive Care Unit: A Medication Management Case Study**
-> *Journal of the American Medical Informatics Association (JAMIA)* &nbsp;·&nbsp; [doi:10.1093/jamia/ocaf127](https://doi.org/10.1093/jamia/ocaf127) &nbsp;·&nbsp;
-> ***Behnaz Eslami** · Majid Afshar . Samie Tootooni . Timothy Miller . Matthew Churpek . Yanjun Gao . Dmitriy Dligach* &nbsp;--&nbsp;
-> LLaMA-3 + LoRA fine-tuned on MIMIC-III · BERTScore 0.842 · Medical ICU specialty adaptation
+---
 
-> **2025** &nbsp;|&nbsp; 📗 **A Performance-Based Voting Framework for Assertion Detection in Clinical Notes** &nbsp;·&nbsp;
-> ***Behnaz Eslami** · Dmitriy Dligach . Benjamin Strickland · Nazanin Azarvash .  Samie Tootooni* &nbsp;--&nbsp;
-> BioBERT · domain-specific embeddings · performance-driven voting mechanism
+## &#128196; Selected Publications
+
+> &#128213; **2026** &nbsp;|&nbsp; **[A Hybrid Language Framework for Ontology-Based Clinical Concept Extraction](https://doi.org/10.1007/s41666-026-00232-0)**  
+> **Behnaz Eslami** et al. &#183; *Journal of Healthcare Informatics Research*
+
+> &#128217; **2026** &nbsp;|&nbsp; **[Lakefront AI Ramblers at MEDIQA-SYNUR 2026: Hybrid Retrieval and LLM Verification for Open-Source Schema-Guided Clinical Information Extraction](https://aclanthology.org/2026.clinicalnlp-1.23/)**  
+> Michael T. Saban, Arsalan Yaghoubi, **Behnaz Eslami**, Samie Tootooni, and Dmitriy Dligach &#183; *Clinical NLP Workshop at LREC*
+
+> &#128216; **2025** &nbsp;|&nbsp; **[Toward Digital Twins in the Intensive Care Unit: A Medication Management Case Study](https://doi.org/10.1093/jamia/ocaf127)**  
+> **Behnaz Eslami** et al. &#183; *Journal of the American Medical Informatics Association (JAMIA)*
+
+> &#128215; **2025** &nbsp;|&nbsp; **[A Performance-Based Voting Framework for Assertion Detection in Clinical Notes](https://doi.org/10.3233/SHTI251014)**  
+> **Behnaz Eslami** et al. &#183; *MEDINFO, Studies in Health Technology and Informatics*
+
 
 <div align="center">
 
 [![Scholar](https://img.shields.io/badge/Full%20Publication%20List-Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ZCOlXioAAAAJ&hl=en)
 &nbsp;
-![Citations](https://img.shields.io/badge/Citations-88-0f766e?style=flat-square)
+![Citations](https://img.shields.io/badge/Citations-103-0f766e?style=flat-square)
 &nbsp;
-![Papers](https://img.shields.io/badge/Papers-14-0f766e?style=flat-square)
+![Papers](https://img.shields.io/badge/Publications-16-0f766e?style=flat-square)
 &nbsp;
-![Reads](https://img.shields.io/badge/Reads-2100+-0f766e?style=flat-square)
+![h-index](https://img.shields.io/badge/h--index-5-0f766e?style=flat-square)
+![i10-index](https://img.shields.io/badge/i10--index-3-0f766e?style=flat-square)
+
+<sub>Google Scholar &#183; December 26, 2026</sub>
 
 </div>
 
 ---
 
-## 🛠 Tech & Methods
+## &#128736; Tech & Methods
 
 <div align="center">
 
@@ -120,6 +132,9 @@ Domain-specific embeddings (BioBERT, clinical sentence transformers), performanc
 ![LoRA](https://img.shields.io/badge/LoRA%20%2F%20PEFT-8B5CF6?style=flat-square&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![DeepSpeed](https://img.shields.io/badge/DeepSpeed-7751ba?style=flat-square)
+![TRL](https://img.shields.io/badge/TRL-7751ba?style=flat-square)
+![QLoRA](https://img.shields.io/badge/QLoRA-7751ba?style=flat-square)
 
 **Healthcare NLP Tasks**
 
@@ -138,9 +153,18 @@ Domain-specific embeddings (BioBERT, clinical sentence transformers), performanc
 ![UMLS](https://img.shields.io/badge/UMLS-14b8a6?style=flat-square)
 ![HL7 FHIR](https://img.shields.io/badge/HL7%20FHIR-14b8a6?style=flat-square)
 
+**Biomedical Data & Engineering**
+
+![Single-cell RNA-seq](https://img.shields.io/badge/Single--cell%20RNA--seq-116a83?style=flat-square)
+![Bulk RNA-seq](https://img.shields.io/badge/Bulk%20RNA--seq-116a83?style=flat-square)
+![BioLORD](https://img.shields.io/badge/BioLORD-116a83?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-116a83?style=flat-square)
+![Shiny](https://img.shields.io/badge/Shiny-116a83?style=flat-square)
+
 **Languages & Databases**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276dc3?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-F89820?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-787CB5?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -150,70 +174,71 @@ Domain-specific embeddings (BioBERT, clinical sentence transformers), performanc
 
 ---
 
-## 🏥 SparkNLP Healthcare Expertise
-
-> Leveraging **John Snow Labs' SparkNLP Healthcare** library for production-grade clinical NLP — one of the most comprehensive biomedical NLP frameworks available.
+## &#127973; Spark NLP Healthcare Expertise
 
 <table>
 <tr>
-<td width="50%">
-
-**🔍 Clinical Named Entity Recognition**
-Extracting medical entities — diagnoses, drugs, dosages, procedures, anatomy — from free-text physician notes and discharge summaries using pre-trained healthcare NER models.
-
+<td width="50%" valign="top">
+<strong>&#128269; Named Entity Recognition</strong>
+<p>Identify diagnoses, medications, doses, and procedures in free-text notes.</p>
 </td>
-<td width="50%">
-
-**✅ Assertion Status Detection**
-Classifying clinical findings as *present*, *absent*, *possible*, *conditional*, or *hypothetical* — a core capability for accurate clinical AI reasoning, benchmarked on i2b2 datasets.
-
+<td width="50%" valign="top">
+<strong>&#9989; Assertion Detection</strong>
+<p>Classify findings as present, absent, possible, conditional, or hypothetical.</p>
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**🔗 Clinical Relation Extraction**
-Identifying relationships between medical entities (e.g., drug–dosage, problem–treatment) to build structured knowledge graphs from unstructured EHR text.
-
+<td width="50%" valign="top">
+<strong>&#128279; Relation Extraction</strong>
+<p>Connect medications to their doses and treatments to the conditions they address.</p>
 </td>
-<td width="50%">
-
-**🔒 De-identification & PHI Removal**
-Applying HIPAA-compliant de-identification pipelines to protect patient privacy in research datasets, enabling safe use of clinical corpora like MIMIC-III.
-
+<td width="50%" valign="top">
+<strong>&#128274; De-identification</strong>
+<p>Detect and mask personal identifiers in clinical text before analysis.</p>
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**🗂 ICD-10 / SNOMED Coding**
-Automated medical code assignment from clinical text using entity linking to standardized vocabularies (UMLS, SNOMED CT, RxNorm), reducing manual coding burden.
-
+<td width="50%" valign="top">
+<strong>&#128450; Clinical Coding</strong>
+<p>Map clinical terms to SNOMED CT, RxNorm, and ICD-10 concepts.</p>
 </td>
-<td width="50%">
-
-**⚡ Scalable Spark Pipelines**
-Building distributed NLP pipelines over large EHR corpora with Apache Spark, enabling clinical text analysis at scale across hospital systems.
-
+<td width="50%" valign="top">
+<strong>&#9889; Apache Spark Pipelines</strong>
+<p>Process large collections of clinical notes with reusable, distributed NLP workflows.</p>
 </td>
 </tr>
 </table>
 
 ---
 
-## 📊 GitHub Stats
+## &#127908; Selected talks
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=behnazeslami&show_icons=true&theme=default&hide_border=true&title_color=0f766e&icon_color=0f766e&text_color=3d4451&bg_color=fafaf8&include_all_commits=true&count_private=true"/>
-&nbsp;&nbsp;
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=behnazeslami&theme=default&hide_border=true&ring=0f766e&fire=0f766e&currStreakLabel=0f766e&background=fafaf8&sideLabels=3d4451&dates=6b7280"/>
-
-</div>
+- **Data Science Day, Salon &#8217;26** &#183; Large language models in Python &#183; March 2026
+- **Applied AI Summit** &#183; [Clinical concept extraction from discharge summaries with Spark NLP and LLMs](https://appliedaisummit.org/enhancing-clinical-concept-extraction-with-spark-nlp-and-llms-a-hybrid-framework-for-discharge-summaries/) &#183; October 2025
 
 ---
 
-## 💡 A bit more about me
+## &#128202; GitHub Stats
+
+<table width="100%">
+<tr>
+<td width="42%" align="center" valign="middle">
+<strong><a href="https://github.com/behnazeslami?tab=repositories">12 public repositories</a></strong><br>
+<sub>December 26, 2026</sub>
+<hr>
+<strong>Pinned Python projects</strong><br>
+<a href="https://github.com/behnazeslami/healthcare-concept-extraction">Healthcare concept extraction</a><br>
+<a href="https://github.com/behnazeslami/Supervised_Fine_Tuning_with_QLoRA">Fine-tuning with QLoRA</a>
+</td>
+<td width="58%" align="center" valign="middle">
+<a href="https://github.com/behnazeslami"><img width="100%" alt="GitHub contribution streak"  src="https://streak-stats.demolab.com/?user=behnazeslami&amp;theme=default&amp;hide_border=true&amp;ring=0f766e&amp;fire=0f766e&amp;currStreakLabel=0f766e&amp;background=fafaf8&amp;sideLabels=3d4451&amp;dates=6b7280"/></a>
+</td>
+</tr>
+</table>
+
+---
+
+## &#128161; A bit more about me
 
 ```python
 researcher = {
@@ -221,13 +246,13 @@ researcher = {
     "pronouns"    : "she / her",
     "affiliation" : "Loyola University Chicago",
     "department"  : ["Computer Science", "Health Informatics & Data Science"],
-    "research"    : ["Clinical NLP", "LLMs", "Digital Twins", "EHR AI"],
+    "research"    : ["Clinical NLP", "Continual Learning", "Digital Twins", "Biomedical AI"],
     "methods"     : ["LLaMA-3", "BioBERT", "LoRA", "PEFT", "BERTScore", "ROUGE-L"],
     "clinical_nlp": ["SparkNLP Healthcare", "Clinical NER", "Assertion Detection",
                      "De-identification", "ICD Coding", "Relation Extraction"],
     "ontologies"  : ["SNOMED CT", "UMLS", "RxNorm", "ICD-10", "HL7 FHIR"],
     "datasets"    : ["MIMIC-III", "i2b2", "ICU physician notes"],
-    "languages"   : ["Python", "Java", "PHP"],
+    "languages"   : ["Python", "R", "Java", "PHP"],
     "databases"   : ["MySQL", "PostgreSQL"],
     "hobbies"     : ["reading", "exercise", "walking"],
     "open_to"     : "research collaborations & clinical AI projects",
@@ -239,6 +264,6 @@ researcher = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=100&section=footer" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0f766e&height=100&section=footer" width="100%"/>
 
 </div>
